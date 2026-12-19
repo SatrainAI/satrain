@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: Apache-2.0
 """Compare fee components for a single document without storing any case details."""
 from __future__ import annotations
 

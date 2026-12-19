@@ -57,3 +57,7 @@ Satrain is an independent project for Syrians at home and abroad. We're working 
 **Please keep personal documents and case details off GitHub**, including in comments, pull requests and screenshots. Use invented examples for testing.
 
 Run `python -B -m unittest -v` to check the calculator. [Artwork and type credits](assets/CREDITS.md).
+
+## License
+
+Satrain's original code and agent instructions published in this repository are licensed under [Apache 2.0](LICENSE). The Satrain name, logos, banner and other brand artwork are excluded. Third-party material and linked legal texts remain subject to their own terms.
